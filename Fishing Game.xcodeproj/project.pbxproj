@@ -1,0 +1,692 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		ACE3EB6F2E78D07C005FD39B /* Fishing Game Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = ACE3EB6E2E78D07C005FD39B /* Fishing Game Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ACE3EB702E78D07C005FD39B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ACE3EB622E78D07B005FD39B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ACE3EB6D2E78D07C005FD39B;
+			remoteInfo = "Fishing Game Watch App";
+		};
+		ACE3EB7E2E78D07D005FD39B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ACE3EB622E78D07B005FD39B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ACE3EB6D2E78D07C005FD39B;
+			remoteInfo = "Fishing Game Watch App";
+		};
+		ACE3EB882E78D07D005FD39B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ACE3EB622E78D07B005FD39B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ACE3EB6D2E78D07C005FD39B;
+			remoteInfo = "Fishing Game Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		ACE3EB942E78D07D005FD39B /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				ACE3EB6F2E78D07C005FD39B /* Fishing Game Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		ACE3EB682E78D07B005FD39B /* Fishing Game.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Fishing Game.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ACE3EB6E2E78D07C005FD39B /* Fishing Game Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Fishing Game Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ACE3EB7D2E78D07D005FD39B /* Fishing Game Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Fishing Game Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ACE3EB872E78D07D005FD39B /* Fishing Game Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Fishing Game Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AC79E2852E7A30CA00B1184F /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AC79E2892E7A31A800B1184F /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AC79E28D2E7A31CD00B1184F /* Managers */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		ACE3EB722E78D07C005FD39B /* Fishing Game Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Fishing Game Watch App";
+			sourceTree = "<group>";
+		};
+		ACE3EB802E78D07D005FD39B /* Fishing Game Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Fishing Game Watch AppTests";
+			sourceTree = "<group>";
+		};
+		ACE3EB8A2E78D07D005FD39B /* Fishing Game Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Fishing Game Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ACE3EB6B2E78D07C005FD39B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACE3EB7A2E78D07D005FD39B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACE3EB842E78D07D005FD39B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ACE3EB612E78D07B005FD39B = {
+			isa = PBXGroup;
+			children = (
+				AC79E28D2E7A31CD00B1184F /* Managers */,
+				AC79E2892E7A31A800B1184F /* Views */,
+				AC79E2852E7A30CA00B1184F /* Models */,
+				ACE3EB722E78D07C005FD39B /* Fishing Game Watch App */,
+				ACE3EB802E78D07D005FD39B /* Fishing Game Watch AppTests */,
+				ACE3EB8A2E78D07D005FD39B /* Fishing Game Watch AppUITests */,
+				ACE3EB692E78D07B005FD39B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ACE3EB692E78D07B005FD39B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ACE3EB682E78D07B005FD39B /* Fishing Game.app */,
+				ACE3EB6E2E78D07C005FD39B /* Fishing Game Watch App.app */,
+				ACE3EB7D2E78D07D005FD39B /* Fishing Game Watch AppTests.xctest */,
+				ACE3EB872E78D07D005FD39B /* Fishing Game Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ACE3EB672E78D07B005FD39B /* Fishing Game */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACE3EB952E78D07D005FD39B /* Build configuration list for PBXNativeTarget "Fishing Game" */;
+			buildPhases = (
+				ACE3EB662E78D07B005FD39B /* Resources */,
+				ACE3EB942E78D07D005FD39B /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ACE3EB712E78D07C005FD39B /* PBXTargetDependency */,
+			);
+			name = "Fishing Game";
+			packageProductDependencies = (
+			);
+			productName = "Fishing Game";
+			productReference = ACE3EB682E78D07B005FD39B /* Fishing Game.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+		ACE3EB6D2E78D07C005FD39B /* Fishing Game Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACE3EB912E78D07D005FD39B /* Build configuration list for PBXNativeTarget "Fishing Game Watch App" */;
+			buildPhases = (
+				ACE3EB6A2E78D07C005FD39B /* Sources */,
+				ACE3EB6B2E78D07C005FD39B /* Frameworks */,
+				ACE3EB6C2E78D07C005FD39B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AC79E2852E7A30CA00B1184F /* Models */,
+				AC79E2892E7A31A800B1184F /* Views */,
+				AC79E28D2E7A31CD00B1184F /* Managers */,
+				ACE3EB722E78D07C005FD39B /* Fishing Game Watch App */,
+			);
+			name = "Fishing Game Watch App";
+			packageProductDependencies = (
+			);
+			productName = "Fishing Game Watch App";
+			productReference = ACE3EB6E2E78D07C005FD39B /* Fishing Game Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		ACE3EB7C2E78D07D005FD39B /* Fishing Game Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACE3EB982E78D07D005FD39B /* Build configuration list for PBXNativeTarget "Fishing Game Watch AppTests" */;
+			buildPhases = (
+				ACE3EB792E78D07D005FD39B /* Sources */,
+				ACE3EB7A2E78D07D005FD39B /* Frameworks */,
+				ACE3EB7B2E78D07D005FD39B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ACE3EB7F2E78D07D005FD39B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				ACE3EB802E78D07D005FD39B /* Fishing Game Watch AppTests */,
+			);
+			name = "Fishing Game Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "Fishing Game Watch AppTests";
+			productReference = ACE3EB7D2E78D07D005FD39B /* Fishing Game Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		ACE3EB862E78D07D005FD39B /* Fishing Game Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACE3EB9B2E78D07D005FD39B /* Build configuration list for PBXNativeTarget "Fishing Game Watch AppUITests" */;
+			buildPhases = (
+				ACE3EB832E78D07D005FD39B /* Sources */,
+				ACE3EB842E78D07D005FD39B /* Frameworks */,
+				ACE3EB852E78D07D005FD39B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ACE3EB892E78D07D005FD39B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				ACE3EB8A2E78D07D005FD39B /* Fishing Game Watch AppUITests */,
+			);
+			name = "Fishing Game Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "Fishing Game Watch AppUITests";
+			productReference = ACE3EB872E78D07D005FD39B /* Fishing Game Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ACE3EB622E78D07B005FD39B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					ACE3EB672E78D07B005FD39B = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					ACE3EB6D2E78D07C005FD39B = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					ACE3EB7C2E78D07D005FD39B = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = ACE3EB6D2E78D07C005FD39B;
+					};
+					ACE3EB862E78D07D005FD39B = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = ACE3EB6D2E78D07C005FD39B;
+					};
+				};
+			};
+			buildConfigurationList = ACE3EB652E78D07B005FD39B /* Build configuration list for PBXProject "Fishing Game" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ACE3EB612E78D07B005FD39B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = ACE3EB692E78D07B005FD39B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ACE3EB672E78D07B005FD39B /* Fishing Game */,
+				ACE3EB6D2E78D07C005FD39B /* Fishing Game Watch App */,
+				ACE3EB7C2E78D07D005FD39B /* Fishing Game Watch AppTests */,
+				ACE3EB862E78D07D005FD39B /* Fishing Game Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ACE3EB662E78D07B005FD39B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACE3EB6C2E78D07C005FD39B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACE3EB7B2E78D07D005FD39B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACE3EB852E78D07D005FD39B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ACE3EB6A2E78D07C005FD39B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACE3EB792E78D07D005FD39B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACE3EB832E78D07D005FD39B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ACE3EB712E78D07C005FD39B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ACE3EB6D2E78D07C005FD39B /* Fishing Game Watch App */;
+			targetProxy = ACE3EB702E78D07C005FD39B /* PBXContainerItemProxy */;
+		};
+		ACE3EB7F2E78D07D005FD39B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ACE3EB6D2E78D07C005FD39B /* Fishing Game Watch App */;
+			targetProxy = ACE3EB7E2E78D07D005FD39B /* PBXContainerItemProxy */;
+		};
+		ACE3EB892E78D07D005FD39B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ACE3EB6D2E78D07C005FD39B /* Fishing Game Watch App */;
+			targetProxy = ACE3EB882E78D07D005FD39B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		ACE3EB8F2E78D07D005FD39B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2C69V76J7Z;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		ACE3EB902E78D07D005FD39B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2C69V76J7Z;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		ACE3EB922E78D07D005FD39B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2C69V76J7Z;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fishing Game";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "samantha-nickle.Fishing-Game.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Debug;
+		};
+		ACE3EB932E78D07D005FD39B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2C69V76J7Z;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fishing Game";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "samantha-nickle.Fishing-Game.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Release;
+		};
+		ACE3EB962E78D07D005FD39B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2C69V76J7Z;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fishing Game";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "samantha-nickle.Fishing-Game";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		ACE3EB972E78D07D005FD39B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2C69V76J7Z;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fishing Game";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "samantha-nickle.Fishing-Game";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ACE3EB992E78D07D005FD39B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2C69V76J7Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "samantha-nickle.Fishing-Game-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fishing Game Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fishing Game Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Debug;
+		};
+		ACE3EB9A2E78D07D005FD39B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2C69V76J7Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "samantha-nickle.Fishing-Game-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fishing Game Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fishing Game Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Release;
+		};
+		ACE3EB9C2E78D07D005FD39B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2C69V76J7Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "samantha-nickle.Fishing-Game-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "Fishing Game Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Debug;
+		};
+		ACE3EB9D2E78D07D005FD39B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2C69V76J7Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "samantha-nickle.Fishing-Game-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "Fishing Game Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ACE3EB652E78D07B005FD39B /* Build configuration list for PBXProject "Fishing Game" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACE3EB8F2E78D07D005FD39B /* Debug */,
+				ACE3EB902E78D07D005FD39B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ACE3EB912E78D07D005FD39B /* Build configuration list for PBXNativeTarget "Fishing Game Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACE3EB922E78D07D005FD39B /* Debug */,
+				ACE3EB932E78D07D005FD39B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ACE3EB952E78D07D005FD39B /* Build configuration list for PBXNativeTarget "Fishing Game" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACE3EB962E78D07D005FD39B /* Debug */,
+				ACE3EB972E78D07D005FD39B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ACE3EB982E78D07D005FD39B /* Build configuration list for PBXNativeTarget "Fishing Game Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACE3EB992E78D07D005FD39B /* Debug */,
+				ACE3EB9A2E78D07D005FD39B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ACE3EB9B2E78D07D005FD39B /* Build configuration list for PBXNativeTarget "Fishing Game Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACE3EB9C2E78D07D005FD39B /* Debug */,
+				ACE3EB9D2E78D07D005FD39B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ACE3EB622E78D07B005FD39B /* Project object */;
+}
